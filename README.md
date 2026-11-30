@@ -35,7 +35,7 @@
 
 How each tag is checked: [How this list stays accurate](#how-this-list-stays-accurate).
 
-> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-11-26. REA and the projects around it move weekly, so read the date next to a number before relying on it.
+> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-11-30. REA and the projects around it move weekly, so read the date next to a number before relying on it.
 
 > ⚠️ Reverse engineering is governed by local law, software licenses and terms of service. This list covers only public information, for learning, research, interoperability and preservation. Make sure you are allowed to analyse the target. See [Legal and controversy](#legal-and-controversy).
 
@@ -193,6 +193,7 @@ These projects came up alongside REA. Their READMEs do not say REA was used, so 
 - [RongleCat/grok-bot-sdk](https://github.com/RongleCat/grok-bot-sdk) - `Manual RE` Unofficial Node.js SDK that reproduces the Grok Bot 0.78.1 desktop client's login, read, send and reply-stream calls. Not an xAI or Cursor product. MIT.
 - [ArvinYin1/grokbot-animation-anatomy](https://github.com/ArvinYin1/grokbot-animation-anatomy) - `Manual RE` Interactive explainer of the Grok Bot avatar engine, from static analysis of the app's `app.asar`: a line-level port checked frame by frame against the original, plus extracted animation data (53 states). Study use only; extracted data stays with its owners. MIT.
 - [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub) - `Rebuild` SVG recreation of the x.ai bot avatar's 14 states, with every constant measured off a reference video rather than taken from the app. MIT for the code, not the design.
+- [aliasfoxkde/FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) - `Rebuild` FireCraft, a clean-room Rust (egui) raster and vector editor modelled on Adobe Fireworks CS6, with an MCP server and builds for Windows, macOS, Linux and the web. The repo name says it was made with Craft Anything; the README names no tool. Contains no Adobe code. Early (v0.3.11). MIT.
 
 ## Static recompilation: games rebuilt as native code
 
@@ -270,6 +271,7 @@ Tools that REA drives, or tools in the same category.
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) - `AI-RE` Agent skill and CLI (Claude Code, Codex) that reverse-engineers a video shot by shot: whether each shot was filmed, AI-generated or coded, the likely prompts, and a remake plan. **Not related to morluto/rea** despite the name; it analyses videos, not software. Apache-2.0.
 - [N0zoM1z0/touhou-reverse-engineering](https://github.com/N0zoM1z0/touhou-reverse-engineering) - `AI-RE` Evidence-first IDA + Codex notes, including runtime patch experiments. No REA mention.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - `AI-RE` MCP server and CLI for USB protocol reverse engineering: capture traffic (pcap/pcapng) while you use a device's Windows vendor app, it decodes the transfers, infers the command structure and generates a Linux userspace driver. **Not related to morluto/rea** despite the name. MIT.
+- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Open reverse-engineering platform served as an MCP server (131 tools), a CLI and a local web UI. It bundles the Ghidra decompiler compiled to WebAssembly alongside decompilers for .NET, Java, Python, Rust and others, so it needs no Java or Python. Samples are never executed, and network access and writes are off by default. A peer of REA, not built on it. MIT.
 - [planners1490/area](https://github.com/planners1490/area) - `AI-RE` Anti-Reverse Engineering Anything: a defensive agent skill and offline Python CLI that audits your own Mach-O, ELF and PE builds for leaked symbols and toolchain paths, obfuscation that the compiler folded away, signing and portability problems, and README claims the binary does not back up. Does not use REA. MIT.
 
 ## Other lists

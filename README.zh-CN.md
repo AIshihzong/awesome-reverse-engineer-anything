@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-11-26。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-11-30。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -198,6 +198,7 @@
 - [RongleCat/grok-bot-sdk](https://github.com/RongleCat/grok-bot-sdk) - `手工逆向` 非官方 Node.js SDK，复现 Grok Bot 0.78.1 桌面客户端的登录、读取、发送和回复流接口。不是 xAI 或 Cursor 的产品。MIT。
 - [ArvinYin1/grokbot-animation-anatomy](https://github.com/ArvinYin1/grokbot-animation-anatomy) - `手工逆向` Grok Bot 头像动画引擎的可交互讲解页，来自对应用 `app.asar` 的静态分析：逐行移植的引擎与原版逐帧对照，另附提取出的动画数据（53 种状态）。仅供学习，提取的数据归原作者所有。MIT。
 - [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub) - `重写` 用 SVG 复刻 x.ai bot 头像的 14 种状态，所有常数都从参考视频里逐帧量出，没有取自应用本身。MIT 只覆盖代码，不覆盖设计。
+- [aliasfoxkde/FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) - `Rebuild` FireCraft：以 Adobe Fireworks CS6 为原型、用 Rust（egui）clean-room 重写的位图与矢量编辑器，带 MCP 服务，提供 Windows、macOS、Linux 和网页版。仓库名说明是用 Craft Anything 做的，README 没有提到工具。不含 Adobe 代码。早期版本（v0.3.11）。MIT。
 
 ## 静态重编译：把游戏翻译成原生程序
 
@@ -275,6 +276,7 @@ REA 编排的底层工具，或同类的"给 Agent 用的逆向工具"。
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) - `AI 逆向` 给 Claude Code、Codex 用的技能和 CLI，逐镜头拆解视频：判断每个镜头是实拍、AI 生成还是代码生成，反推提示词，并给出复刻方案。**虽然名字带 REA，但和 morluto/rea 无关**，它分析的是视频而不是软件。Apache-2.0。
 - [N0zoM1z0/touhou-reverse-engineering](https://github.com/N0zoM1z0/touhou-reverse-engineering) - `AI 逆向` 基于 IDA Pro + Codex 的逆向笔记，以证据为先，记录运行时补丁等实验。README 未提 REA。
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - `AI 逆向` USB 协议逆向的 MCP 服务器和 CLI：一边使用设备的 Windows 厂商软件一边抓包（pcap/pcapng），它解码传输、推断命令结构并生成 Linux 用户态驱动。**虽然名字带 rea，但和 morluto/rea 无关**。MIT。
+- [isneoz1/revelix](https://github.com/isneoz1/revelix) - 开源逆向平台，同时提供 MCP 服务（131 个工具）、命令行和本地网页界面。内置编译成 WebAssembly 的 Ghidra 反编译器，以及 .NET、Java、Python、Rust 等反编译器，不需要装 Java 或 Python。样本只解析不执行，网络和写入默认关闭。与 REA 同类，不基于 REA。MIT。
 - [planners1490/area](https://github.com/planners1490/area) - `AI 逆向` 防御方向的 Agent Skill 和离线 Python CLI（Anti-Reverse Engineering Anything），检查你自己的 Mach-O、ELF、PE 构建产物：符号和工具链路径泄露、被编译器优化掉的混淆、签名与可移植性问题，以及 README 里二进制撑不起来的说法。不使用 REA。MIT。
 
 ## 其他列表
