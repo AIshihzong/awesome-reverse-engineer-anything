@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-11-30。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-03。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -246,6 +246,7 @@
 - [nesaon03/XYREVERSE](https://github.com/nesaon03/XYREVERSE) - `AI 逆向` 覆盖 IDA、Ghidra、内核驱动、.NET、IL2CPP、Unreal、Frida、x64dbg 与 REA 的 Agent Skill 包。MIT。
 - [kandada/rea-python](https://github.com/kandada/rea-python) - `AI 逆向` REA 的非官方 Python 移植，作者因为自家 Python 语言的 Agent 产品需要原生集成而写。上游作者未背书。MIT。
 - [Fractal-Tess/rea-flake](https://github.com/Fractal-Tess/rea-flake) - `AI 逆向` 打包成 Nix 包的 REA。MIT。
+- [conda-forge/rea-agents-feedstock](https://github.com/conda-forge/rea-agents-feedstock) - REA（`rea-agents`）的 conda-forge 软件包，不会安装 Hopper、Ghidra 或 IDA。软件包 MIT，构建配方 BSD-3-Clause。
 - [cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything) - `AI 逆向` MCP Server、操作手册和 Agent Skill，让编码 Agent 给单机游戏加上联机合作：先找现成的联机 Mod，必要时逆向游戏，用机器人测试，再打包到 Steam 上和朋友一起玩。建议搭配 REA、GhidraMCP 或 ida-pro-mcp 等逆向 MCP。每位玩家都要有自己的正版游戏，不涉及反作弊和在线服务。MIT。
 
 ## 教程与深度调研
@@ -284,6 +285,7 @@ REA 编排的底层工具，或同类的"给 Agent 用的逆向工具"。
 - [AIshihzong/awesome-tv-debloat](https://github.com/AIshihzong/awesome-tv-debloat) - 同一维护者的姊妹清单：CleanYourTV 走红后，用编程 Agent 和其他工具给智能电视去广告、精简的 80 多个项目，按电视品牌整理，每条写明要不要 root、能不能还原。中英双语，CC0-1.0。
 - [AIshihzong/awesome-switch-recomp](https://github.com/AIshihzong/awesome-switch-recomp) - 同一维护者的姊妹清单：60 个 Switch 和 Switch 2 静态重编译和原生移植项目，很多由 AI 编程 Agent 完成，按设备（iPhone、Mac、PC、Steam Deck、Android）整理，每条写明需要哪个游戏版本。只收自备正版。中英双语，CC0-1.0。
 - [sqwu/rea-gems](https://github.com/sqwu/rea-gems) - 每天自动更新的 REA 案例库，抓取官方案例、GitHub、HN 和 Reddit。镜像克隆较多，需人工甄别。
+- [git-sanbu/awesome-rea](https://github.com/git-sanbu/awesome-rea) - 13 种语言的 REA 案例合集（截至 2026-12-03 共 49 个）。每个案例单独写明 REA 起了什么作用、哪些还没核实，另有可搜索的网站。
 - [miles990/rea-case-rankings](https://github.com/miles990/rea-case-rankings) - 按统一评分标准排名的 REA 案例榜，每日更新，提供 JSON / RSS / llms.txt。原名 `rea-awesome`，已改名。
 - [kaixinbaba/awesome-rea](https://github.com/kaixinbaba/awesome-rea) - 开源逆向、重实现与兼容替代品目录（[awesomerea.com](https://awesomerea.com)），不要求使用 REA。
 - [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) - AI 逆向工具列表，每个仓库都有安全评级，中英双语。
