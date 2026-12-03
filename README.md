@@ -35,7 +35,7 @@
 
 How each tag is checked: [How this list stays accurate](#how-this-list-stays-accurate).
 
-> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-11-30. REA and the projects around it move weekly, so read the date next to a number before relying on it.
+> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-03. REA and the projects around it move weekly, so read the date next to a number before relying on it.
 
 > ⚠️ Reverse engineering is governed by local law, software licenses and terms of service. This list covers only public information, for learning, research, interoperability and preservation. Make sure you are allowed to analyse the target. See [Legal and controversy](#legal-and-controversy).
 
@@ -241,6 +241,7 @@ A rewrite where every step is compared with recorded behaviour of the original p
 - [nesaon03/XYREVERSE](https://github.com/nesaon03/XYREVERSE) - `AI-RE` Agent skill pack covering IDA, Ghidra, kernel drivers, .NET, IL2CPP, Unreal, Frida, x64dbg and REA. MIT.
 - [kandada/rea-python](https://github.com/kandada/rea-python) - `AI-RE` Unofficial Python port of REA, written because the author's Python-based agent products needed native integration. Not endorsed by the upstream authors. MIT.
 - [Fractal-Tess/rea-flake](https://github.com/Fractal-Tess/rea-flake) - `AI-RE` REA packaged for Nix. MIT.
+- [conda-forge/rea-agents-feedstock](https://github.com/conda-forge/rea-agents-feedstock) - conda-forge package for REA (`rea-agents`). It does not install Hopper, Ghidra or IDA. Package MIT, recipe BSD-3-Clause.
 - [cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything) - `AI-RE` MCP server, playbook and agent skills that have a coding agent add co-op to a single-player game: look for existing co-op mods, reverse-engineer the game if needed, test with bots, and package it for Steam. Suggests pairing it with a reverse-engineering MCP such as REA, GhidraMCP or ida-pro-mcp. Every player needs their own copy, and it does not touch anti-cheat or online services. MIT.
 
 ## Guides and research
@@ -279,6 +280,7 @@ Tools that REA drives, or tools in the same category.
 - [AIshihzong/awesome-tv-debloat](https://github.com/AIshihzong/awesome-tv-debloat) - Sister list from the same maintainer: 80+ projects where coding agents and other tools strip ads and bloat from smart TVs (CleanYourTV and the wave after it), sorted by TV, each checked for root and undo. Bilingual. CC0-1.0.
 - [AIshihzong/awesome-switch-recomp](https://github.com/AIshihzong/awesome-switch-recomp) - Sister list from the same maintainer: 60 Switch and Switch 2 static recompilations and native ports, many written with AI coding agents, sorted by device (iPhone, Mac, PC, Steam Deck, Android) with the game version each needs. Own-copy only. Bilingual. CC0-1.0.
 - [sqwu/rea-gems](https://github.com/sqwu/rea-gems) - Daily-updated gallery of REA cases, built from official pages, GitHub, HN and Reddit. Includes some mirror clones; check before use.
+- [git-sanbu/awesome-rea](https://github.com/git-sanbu/awesome-rea) - REA case collection in 13 languages (49 cases as of 2026-12-03). Each case gets its own write-up of what REA contributed and what is still unverified, plus a searchable site.
 - [miles990/rea-case-rankings](https://github.com/miles990/rea-case-rankings) - Daily scored ranking of REA cases with JSON, RSS and llms.txt (formerly `rea-awesome`).
 - [kaixinbaba/awesome-rea](https://github.com/kaixinbaba/awesome-rea) - Catalog of reverse-engineering, reimplementation and compatible alternatives ([awesomerea.com](https://awesomerea.com)). REA is not required.
 - [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) - AI reverse-engineering tools, each with a security rating. Bilingual.
