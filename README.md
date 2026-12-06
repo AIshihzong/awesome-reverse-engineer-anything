@@ -274,6 +274,7 @@ Tools that REA drives, or tools in the same category.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - `AI-RE` MCP server and CLI for USB protocol reverse engineering: capture traffic (pcap/pcapng) while you use a device's Windows vendor app, it decodes the transfers, infers the command structure and generates a Linux userspace driver. **Not related to morluto/rea** despite the name. MIT.
 - [isneoz1/revelix](https://github.com/isneoz1/revelix) - Open reverse-engineering platform served as an MCP server (131 tools), a CLI and a local web UI. It bundles the Ghidra decompiler compiled to WebAssembly alongside decompilers for .NET, Java, Python, Rust and others, so it needs no Java or Python. Samples are never executed, and network access and writes are off by default. A peer of REA, not built on it. MIT.
 - [planners1490/area](https://github.com/planners1490/area) - `AI-RE` Anti-Reverse Engineering Anything: a defensive agent skill and offline Python CLI that audits your own Mach-O, ELF and PE builds for leaked symbols and toolchain paths, obfuscation that the compiler folded away, signing and portability problems, and README claims the binary does not back up. Does not use REA. MIT.
+- [xgbtxy/ap](https://github.com/xgbtxy/ap) - `AI-RE` Single-binary Rust CLI and 37-tool MCP server (`ap mcp`) for coding agents with zero-dependency static inspection of PE, ELF, Java, .NET, Protobuf, Electron `.asar`, and firmware blobs alongside Tree-sitter AST mapping and JS route/JWT/secret extraction. Does not use REA. MIT.
 
 ## Other lists
 
