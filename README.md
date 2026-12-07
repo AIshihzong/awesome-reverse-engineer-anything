@@ -35,7 +35,7 @@
 
 How each tag is checked: [How this list stays accurate](#how-this-list-stays-accurate).
 
-> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-03. REA and the projects around it move weekly, so read the date next to a number before relying on it.
+> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-07. REA and the projects around it move weekly, so read the date next to a number before relying on it.
 
 > ⚠️ Reverse engineering is governed by local law, software licenses and terms of service. This list covers only public information, for learning, research, interoperability and preservation. Make sure you are allowed to analyse the target. See [Legal and controversy](#legal-and-controversy).
 
@@ -150,6 +150,7 @@ Tags show the evidence source. Repo stars change daily, so they are not listed h
 - [E2-Veera/calendar-reconstruction](https://github.com/E2-Veera/calendar-reconstruction) - `REA` Proof-of-concept rebuild of macOS Calendar in Swift/SwiftUI: month, week, day and year views, events, multiple calendars and search. The behaviour comes from REA evidence (rea-agents 6.5.0) on Calendar.app, with summaries in `evidence/rea/`. The README says it contains no Apple code or assets and does not commit the extracted resources. No license file.
 - [soyrochus/mucrab](https://github.com/soyrochus/mucrab) - `REA (partial)` Rust port of muCommander's file-manager workflows (local, ZIP and SFTP browsing, copy, search, viewer, tabs), reconstructed from its published Java binaries. A pinned REA 6.5.0 probe inventories the JARs and checks class fingerprints; method recovery uses CFR and `javap`, not REA. Experimental. GPL-3.0.
 - [devtechedge/feature-heist](https://github.com/devtechedge/feature-heist) - `REA` CLI that turns REA output into clean-room TypeScript rebuilds of single features, each checked against the original: a Markdown toggle from an MIT Electron app, the WETH9 contract from its bytecode, an npm search client from a HAR capture, Humanizer number words from the .NET assembly, and a function from a native ELF via Ghidra. The REA evidence is stored and hash-pinned, and every rebuild has a differential test. MIT.
+- [cnrrt/rea-strong](https://github.com/cnrrt/rea-strong) - `REA` Pre-alpha iPhone app for logging strength workouts, written by AI coding agents that use REA to observe how the Strong app behaves. So far the repo holds the build pipeline and a placeholder screen. Not affiliated with Strong and contains none of its code, icons, images or text. MIT.
 
 ### Hardware, protocols and drivers
 
