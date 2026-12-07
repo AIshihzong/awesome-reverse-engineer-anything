@@ -279,6 +279,7 @@ REA 编排的底层工具，或同类的"给 Agent 用的逆向工具"。
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - `AI 逆向` USB 协议逆向的 MCP 服务器和 CLI：一边使用设备的 Windows 厂商软件一边抓包（pcap/pcapng），它解码传输、推断命令结构并生成 Linux 用户态驱动。**虽然名字带 rea，但和 morluto/rea 无关**。MIT。
 - [isneoz1/revelix](https://github.com/isneoz1/revelix) - 开源逆向平台，同时提供 MCP 服务（131 个工具）、命令行和本地网页界面。内置编译成 WebAssembly 的 Ghidra 反编译器，以及 .NET、Java、Python、Rust 等反编译器，不需要装 Java 或 Python。样本只解析不执行，网络和写入默认关闭。与 REA 同类，不基于 REA。MIT。
 - [planners1490/area](https://github.com/planners1490/area) - `AI 逆向` 防御方向的 Agent Skill 和离线 Python CLI（Anti-Reverse Engineering Anything），检查你自己的 Mach-O、ELF、PE 构建产物：符号和工具链路径泄露、被编译器优化掉的混淆、签名与可移植性问题，以及 README 里二进制撑不起来的说法。不使用 REA。MIT。
+- [xgbtxy/ap](https://github.com/xgbtxy/ap) - `AI 逆向` 单文件 Rust CLI 与 37 工具 MCP 服务（`ap mcp`），内置零依赖静态解析 PE、ELF、Java、.NET、Protobuf、Electron `.asar` 与固件二进制，并结合 Tree-sitter AST 代码映射和 JS 路由/JWT/密钥提取。不使用 REA。MIT。
 
 ## 其他列表
 
