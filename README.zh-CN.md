@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-03。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-07。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -154,6 +154,7 @@
 - [E2-Veera/calendar-reconstruction](https://github.com/E2-Veera/calendar-reconstruction) - `REA` 用 Swift/SwiftUI 复刻 macOS 日历的概念验证：月、周、日、年视图，事件、多日历和搜索。行为依据来自对 Calendar.app 的 REA 分析（rea-agents 6.5.0），摘要在 `evidence/rea/`。README 说明不含苹果的代码和素材，也没有提交提取出的资源文件。No license file。
 - [soyrochus/mucrab](https://github.com/soyrochus/mucrab) - `REA（部分）` 把 muCommander 的文件管理功能（本地、ZIP、SFTP 浏览，复制、搜索、查看器、标签页）从已发布的 Java 二进制移植到 Rust。固定版本的 REA 6.5.0 负责清点 JAR 内容、核对类指纹；方法还原用的是 CFR 和 `javap`，不是 REA。实验性。GPL-3.0。
 - [devtechedge/feature-heist](https://github.com/devtechedge/feature-heist) - `REA` 把 REA 的分析输出变成单个功能的净室 TypeScript 重写，并逐一和原版对照测试：MIT 许可的 Electron 应用里的 Markdown 切换、从字节码还原的 WETH9 合约、从 HAR 抓包还原的 npm 搜索客户端、从 .NET 程序集还原的 Humanizer 数字转英文，以及经 Ghidra 从原生 ELF 还原的一个函数。REA 证据会存档并记录哈希，每个重写都有差分测试。MIT。
+- [cnrrt/rea-strong](https://github.com/cnrrt/rea-strong) - `REA` 由 AI 编程 Agent 编写的 iPhone 力量训练记录应用，Agent 用 REA 观察 Strong 应用的行为，再写出功能相同的自己的应用。目前是 pre-alpha，仓库里只有构建流程和一个占位界面。与 Strong 官方无关，不含其代码、图标、图片或文字。MIT。
 
 ### 硬件、协议与驱动
 
