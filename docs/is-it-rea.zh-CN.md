@@ -6,11 +6,11 @@
 
 很多案例都写着"用 REA 做的"。这一页把每个案例和项目自己的 README、作者帖子或官方案例逐一对照，并记录结果。首次核对于 2026-10-14；2026-11-10 又对照每个仓库当前的 README 和 Agent 说明文件重新核对了「README 写明用了 REA？」一栏，没有变化。我们的环境无法打开 X 帖子，所以对于 X 上的案例，我们依据的是表格里注明的第三方案例记录。
 
-**汇总（共 46 行，2026-12-07）：**
+**汇总（共 47 行，2026-12-10）：**
 
 - **32 个确认：** README、Agent 说明文件（AGENTS.md、CLAUDE.md）或官方案例写明用了 REA。
 - **3 个部分使用：** 只有一部分工作用了 REA。
-- **4 个未核实：** 2 个只有作者帖子里的说法，2 个找不到说明用了什么工具的来源。
+- **5 个未核实：** 3 个只有作者本人的说法（帖子或仓库简介），2 个找不到说明用了什么工具的来源。
 - **7 个不是 REA：** 用的是其他 AI 工具（多数是 Claude Code 或 Codex 配 Ghidra、IDA）、手工逆向，或只是名字相近的无关项目。
 
 REA 到底有没有帮助是另一个问题。本列表收录的两组对照实验，[rea-lab](https://github.com/pablodiazjorge/rea-lab)（482 次预注册运行）和 [leanrea](https://github.com/aicodeking/leanrea)（36 次运行），都没有发现 REA 显著提高解题率，而且时间和成本更高。两者样本都不大。详见[REA 到底有没有用：对照实验](../README.zh-CN.md#rea-到底有没有用对照实验)。
@@ -63,5 +63,6 @@ REA 到底有没有帮助是另一个问题。本列表收录的两组对照实�
 | [DiskLens](https://github.com/KarlssonChristoffer/DiskLens)                                | 是                                  | —                                   | **已确认。** 先用 REA 研究了 WinDirStat 2.5.0。                                          |
 | [SCP: CB Remaster Android](https://github.com/mesflit/scp-cb-remaster-godot-android)       | 是                                  | `analysis/` 里有 REA 证据 JSON          | **已确认。** 用 REA 6.10.1 分析了游戏二进制，移植尚未完成。                                         |
 | [rea-strong](https://github.com/cnrrt/rea-strong)                                          | 是                                  | —                                   | **已确认。** pre-alpha，目前只有占位界面。                                                   |
+| [synapse-3-rs](https://github.com/tirbofish/synapse-3-rs)                                  | 否                                  | 仓库简介写了 REA                          | **作者说用了，但 README 没写。**                                                         |
 
 如果你发现这里有错误的案例，请使用案例表单提交 Issue。
