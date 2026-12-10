@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-07。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-10。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -165,6 +165,7 @@
 - [bitwisecook/quicken-2002-dumper](https://github.com/bitwisecook/quicken-2002-dumper) - `REA` 用 Python 把 Quicken 2002 的 QDF v3 数据库及几种配套文件导出成 SQLite，不装 Quicken 也能读旧账本。README 写明借助 `reverse-engineer-anything` 和 AI 完成。结论用页校验和、记录校验和加密测试向量核对过，但还没有和可信的 Quicken 导出结果对照。公有领域（Unlicense）。
 - [Shirozo/xid8300-linux](https://github.com/Shirozo/xid8300-linux) - `REA` Matica XID8300 / XID8100 证卡打印机的 Linux CUPS 过滤器、网络后端和 PPD。README 写明由 Claude Code 驱动 REA 分析 Windows 驱动、还原 TCP 协议，再写出驱动；已在 XID8100 上打印成功，很多选项尚未实测。不含厂商代码。GPL-2.0-or-later。
 - [nicolvus/a6000-fw-decomp](https://github.com/nicolvus/a6000-fw-decomp) - `REA（Agent 说明）` 🇪🇸 逆向 Sony A6000 固件 3.21，实现全电子快门。2 字节补丁让真机静音拍摄成功；之后一个版本让相机无法开机，后经 SWD 救回。README 没写用的工具，仓库的 AGENTS.md 要求 Agent 先用 REA、Ghidra 作备用。实验性，只在一台相机上测过。MIT。
+- [tirbofish/synapse-3-rs](https://github.com/tirbofish/synapse-3-rs) - `REA` 用 Rust 写的 CLI 和 GPUI 桌面应用，不用运行 Synapse 就能设置雷蛇 Basilisk V3 X HyperSpeed 鼠标：DPI、回报率、按键映射、滚轮灯效和电源设置，全部写入鼠标板载存储。协议是从 Synapse 3 的 `RzCtl_00B9.dll` 逆向出来的，整理在 `PROTOCOL.md`。仓库简介说这是 AI 生成、用 REA 逆向的版本，README 没写用了什么工具。仅支持 Windows 和这一款鼠标。Cargo.toml 声明 MIT，没有许可证文件。
 
 ### 安全分析与评测
 
