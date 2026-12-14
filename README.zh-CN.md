@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-10。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-14。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -155,6 +155,7 @@
 - [soyrochus/mucrab](https://github.com/soyrochus/mucrab) - `REA（部分）` 把 muCommander 的文件管理功能（本地、ZIP、SFTP 浏览，复制、搜索、查看器、标签页）从已发布的 Java 二进制移植到 Rust。固定版本的 REA 6.5.0 负责清点 JAR 内容、核对类指纹；方法还原用的是 CFR 和 `javap`，不是 REA。实验性。GPL-3.0。
 - [devtechedge/feature-heist](https://github.com/devtechedge/feature-heist) - `REA` 把 REA 的分析输出变成单个功能的净室 TypeScript 重写，并逐一和原版对照测试：MIT 许可的 Electron 应用里的 Markdown 切换、从字节码还原的 WETH9 合约、从 HAR 抓包还原的 npm 搜索客户端、从 .NET 程序集还原的 Humanizer 数字转英文，以及经 Ghidra 从原生 ELF 还原的一个函数。REA 证据会存档并记录哈希，每个重写都有差分测试。MIT。
 - [cnrrt/rea-strong](https://github.com/cnrrt/rea-strong) - `REA` 由 AI 编程 Agent 编写的 iPhone 力量训练记录应用，Agent 用 REA 观察 Strong 应用的行为，再写出功能相同的自己的应用。目前是 pre-alpha，仓库里只有构建流程和一个占位界面。与 Strong 官方无关，不含其代码、图标、图片或文字。MIT。
+- [aitorcastel/ai_experiment_reversing_calculator](https://github.com/aitorcastel/ai_experiment_reversing_calculator) - `REA` 用 REA 7.0.0 和 Ghidra 分析 Ubuntu 里剥离过符号的 GNOME Calculator 46 二进制，再用 C 重写出它的数学引擎。附带一个类似 `gcalccmd` 的命令行工具，以及按原版布局做的 GTK3 窗口，有基础、高级、财务和编程模式。`REPORT.md` 把每个行为对应到二进制里的来源函数。GNOME Calculator 本身就是开源的（GPL-3.0-or-later），所以这是一次还原实验，而不是替代品。没有许可证文件。
 
 ### 硬件、协议与驱动
 
@@ -166,6 +167,7 @@
 - [Shirozo/xid8300-linux](https://github.com/Shirozo/xid8300-linux) - `REA` Matica XID8300 / XID8100 证卡打印机的 Linux CUPS 过滤器、网络后端和 PPD。README 写明由 Claude Code 驱动 REA 分析 Windows 驱动、还原 TCP 协议，再写出驱动；已在 XID8100 上打印成功，很多选项尚未实测。不含厂商代码。GPL-2.0-or-later。
 - [nicolvus/a6000-fw-decomp](https://github.com/nicolvus/a6000-fw-decomp) - `REA（Agent 说明）` 🇪🇸 逆向 Sony A6000 固件 3.21，实现全电子快门。2 字节补丁让真机静音拍摄成功；之后一个版本让相机无法开机，后经 SWD 救回。README 没写用的工具，仓库的 AGENTS.md 要求 Agent 先用 REA、Ghidra 作备用。实验性，只在一台相机上测过。MIT。
 - [tirbofish/synapse-3-rs](https://github.com/tirbofish/synapse-3-rs) - `REA` 用 Rust 写的 CLI 和 GPUI 桌面应用，不用运行 Synapse 就能设置雷蛇 Basilisk V3 X HyperSpeed 鼠标：DPI、回报率、按键映射、滚轮灯效和电源设置，全部写入鼠标板载存储。协议是从 Synapse 3 的 `RzCtl_00B9.dll` 逆向出来的，整理在 `PROTOCOL.md`。仓库简介说这是 AI 生成、用 REA 逆向的版本，README 没写用了什么工具。仅支持 Windows 和这一款鼠标。Cargo.toml 声明 MIT，没有许可证文件。
+- [palaashatri/vostro-1550-touchpad-driver](https://github.com/palaashatri/vostro-1550-touchpad-driver) - `REA` 戴尔 Vostro 1550 上 Alps 触控板（`ACPI\DLL0508`）的开源 Windows KMDF 过滤驱动，在同一驱动栈位置替换厂商的 `Apfiltr.sys`。用 REA（`rea-agents` 7.1.0）加 Ghidra 反编译了厂商驱动，步骤和 Evidence JSON 放在 `docs/REA-ANALYSIS.md` 和 `evidence/`，不含厂商二进制。v0.1 只观察和记录数据包，2026-12-13 已在真机上完成安装和回滚测试。测试签名。MIT。
 
 ### 安全分析与评测
 
