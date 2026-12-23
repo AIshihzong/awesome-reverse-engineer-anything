@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-14。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-23。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -135,6 +135,7 @@
 - [OpenRsG/GunZRs](https://github.com/OpenRsG/GunZRs) - `REA` 用 Rust + Bevy 重写《GunZ: The Duel》，读取 Steam 安装的原版资源。原版可执行文件有加壳，REA 在移植中的作用有限。Apache-2.0。
 - [a-barzanti/ai-rebuilds](https://github.com/a-barzanti/ai-rebuilds) - `REA` 社区项目，把停止更新的游戏复原到浏览器中。贡献者用 REA 写出规格，再据此构建。规则禁止提交原版游戏文件。MIT。
 - [mesflit/scp-cb-remaster-godot-android](https://github.com/mesflit/scp-cb-remaster-godot-android) - `REA` 把免费同人游戏《SCP: Containment Breach Remaster》0.5.0 原生移植到 Android（Godot 4.6）。先用 REA 6.10.1 分析 `CB-Remaster.exe` 及其 .NET 程序集，证据 JSON 放在 `analysis/`。目前做了三个区域和四个 SCP。仓库附带压缩后的原版素材。CC BY-SA 3.0，与原作相同。
+- [TheDutchDev/WorldsAdrift.NET](https://github.com/TheDutchDev/WorldsAdrift.NET) - `REA` 为 2019 年停服的《Worlds Adrift》客户端写的 .NET 本地服务器，替代原来的登录服务和 SpatialOS 游戏服务器：角色、制作、采集、飞船、领地和 255 座岛屿的世界都能用。部分初始数值来自更早的 Worlds Adrift Reborn 项目。仓库简介说用 Claude 和 REA 逆向了服务器，README 没写用了什么工具。需要自备游戏，仓库不含游戏文件和背景文本。粉丝项目，未获 Bossa Studios 认可。MIT。
 
 ### 桌面应用与工具复刻
 
