@@ -35,7 +35,7 @@
 
 How each tag is checked: [How this list stays accurate](#how-this-list-stays-accurate).
 
-> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-14. REA and the projects around it move weekly, so read the date next to a number before relying on it.
+> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-23. REA and the projects around it move weekly, so read the date next to a number before relying on it.
 
 > ⚠️ Reverse engineering is governed by local law, software licenses and terms of service. This list covers only public information, for learning, research, interoperability and preservation. Make sure you are allowed to analyse the target. See [Legal and controversy](#legal-and-controversy).
 
@@ -131,6 +131,7 @@ Tags show the evidence source. Repo stars change daily, so they are not listed h
 - [OpenRsG/GunZRs](https://github.com/OpenRsG/GunZRs) - `REA` Rust + Bevy rewrite of *GunZ: The Duel*, reading the Steam install. The executable is packed, so REA's role in the port is limited. Apache-2.0.
 - [a-barzanti/ai-rebuilds](https://github.com/a-barzanti/ai-rebuilds) - `REA` Community collection of abandoned games rebuilt for the browser. Contributors use REA to write specs, then build from those specs. Ground rules forbid committing original game files. MIT.
 - [mesflit/scp-cb-remaster-godot-android](https://github.com/mesflit/scp-cb-remaster-godot-android) - `REA` Native Android port of the free fan game *SCP: Containment Breach Remaster* 0.5.0 to Godot 4.6, rebuilt after REA 6.10.1 analysed `CB-Remaster.exe` and its .NET assemblies; the REA evidence JSON is in `analysis/`. Covers three zones and four SCPs so far. Ships downscaled game assets. CC BY-SA 3.0, the same licence as the original.
+- [TheDutchDev/WorldsAdrift.NET](https://github.com/TheDutchDev/WorldsAdrift.NET) - `REA` (repo description) .NET local server for the Worlds Adrift client, which shut down in 2019. It replaces the old login service and the SpatialOS game server: characters, crafting, gathering, ships, territory and the 255-island world work. Starting values come partly from the earlier Worlds Adrift Reborn project. The repo description says Claude and REA were used to reverse-engineer the server; the README does not name the tools. Needs your own copy of the game, and ships none of its files or lore texts. Fan project, not approved by Bossa Studios. MIT.
 
 ### Apps and tools
 
