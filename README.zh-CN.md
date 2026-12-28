@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-23。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-28。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -157,6 +157,7 @@
 - [devtechedge/feature-heist](https://github.com/devtechedge/feature-heist) - `REA` 把 REA 的分析输出变成单个功能的净室 TypeScript 重写，并逐一和原版对照测试：MIT 许可的 Electron 应用里的 Markdown 切换、从字节码还原的 WETH9 合约、从 HAR 抓包还原的 npm 搜索客户端、从 .NET 程序集还原的 Humanizer 数字转英文，以及经 Ghidra 从原生 ELF 还原的一个函数。REA 证据会存档并记录哈希，每个重写都有差分测试。MIT。
 - [cnrrt/rea-strong](https://github.com/cnrrt/rea-strong) - `REA` 由 AI 编程 Agent 编写的 iPhone 力量训练记录应用，Agent 用 REA 观察 Strong 应用的行为，再写出功能相同的自己的应用。目前是 pre-alpha，仓库里只有构建流程和一个占位界面。与 Strong 官方无关，不含其代码、图标、图片或文字。MIT。
 - [aitorcastel/ai_experiment_reversing_calculator](https://github.com/aitorcastel/ai_experiment_reversing_calculator) - `REA` 用 REA 7.0.0 和 Ghidra 分析 Ubuntu 里剥离过符号的 GNOME Calculator 46 二进制，再用 C 重写出它的数学引擎。附带一个类似 `gcalccmd` 的命令行工具，以及按原版布局做的 GTK3 窗口，有基础、高级、财务和编程模式。`REPORT.md` 把每个行为对应到二进制里的来源函数。GNOME Calculator 本身就是开源的（GPL-3.0-or-later），所以这是一次还原实验，而不是替代品。没有许可证文件。
+- [niko4244/ferrum-browser](https://github.com/niko4244/ferrum-browser) - `REA（部分）` 由一组 AI Agent 用 Rust 从零写的早期浏览器外壳和渲染引擎：HTTPS 抓取、html5ever 解析、自写的 CSS 层叠和块级/行内布局、软件光栅化、用 Boa 跑简单脚本，以及带标签页和书签的 egui 窗口。REA（`rea-agents` 7.2.0）只用来检查 Chrome 的 Debian 安装包、了解架构，证据放在 `docs/research`，没有用到 Chrome 的代码。只是原型，不能替代 Chrome。MIT。
 
 ### 硬件、协议与驱动
 

@@ -35,7 +35,7 @@
 
 How each tag is checked: [How this list stays accurate](#how-this-list-stays-accurate).
 
-> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-23. REA and the projects around it move weekly, so read the date next to a number before relying on it.
+> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-28. REA and the projects around it move weekly, so read the date next to a number before relying on it.
 
 > ⚠️ Reverse engineering is governed by local law, software licenses and terms of service. This list covers only public information, for learning, research, interoperability and preservation. Make sure you are allowed to analyse the target. See [Legal and controversy](#legal-and-controversy).
 
@@ -153,6 +153,7 @@ Tags show the evidence source. Repo stars change daily, so they are not listed h
 - [devtechedge/feature-heist](https://github.com/devtechedge/feature-heist) - `REA` CLI that turns REA output into clean-room TypeScript rebuilds of single features, each checked against the original: a Markdown toggle from an MIT Electron app, the WETH9 contract from its bytecode, an npm search client from a HAR capture, Humanizer number words from the .NET assembly, and a function from a native ELF via Ghidra. The REA evidence is stored and hash-pinned, and every rebuild has a differential test. MIT.
 - [cnrrt/rea-strong](https://github.com/cnrrt/rea-strong) - `REA` Pre-alpha iPhone app for logging strength workouts, written by AI coding agents that use REA to observe how the Strong app behaves. So far the repo holds the build pipeline and a placeholder screen. Not affiliated with Strong and contains none of its code, icons, images or text. MIT.
 - [aitorcastel/ai_experiment_reversing_calculator](https://github.com/aitorcastel/ai_experiment_reversing_calculator) - `REA` C reconstruction of GNOME Calculator 46's math engine, rebuilt from what REA 7.0.0 and Ghidra recovered from the stripped Ubuntu binary. It ships a `gcalccmd`-style CLI and a GTK3 window laid out like the original, with Basic, Advanced, Financial and Programming modes. `REPORT.md` maps each behaviour to the binary function it came from. GNOME Calculator is itself open source (GPL-3.0-or-later), so this is an experiment in recovery rather than a replacement. No license file.
+- [niko4244/ferrum-browser](https://github.com/niko4244/ferrum-browser) - `REA (partial)` Early browser shell and rendering engine written from scratch in Rust by a small agent swarm: HTTPS fetching, html5ever parsing, its own CSS cascade and block/inline layout, a software rasterizer, Boa for simple scripts, and an egui window with tabs and bookmarks. REA (`rea-agents` 7.2.0) was used only to inspect the Chrome Debian package for architecture context, with the evidence in `docs/research`; no Chrome code is used. A prototype, not a Chrome replacement. MIT.
 
 ### Hardware, protocols and drivers
 

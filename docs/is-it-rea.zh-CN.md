@@ -6,10 +6,10 @@
 
 很多案例都写着"用 REA 做的"。这一页把每个案例和项目自己的 README、作者帖子或官方案例逐一对照，并记录结果。首次核对于 2026-10-14；2026-11-10 又对照每个仓库当前的 README 和 Agent 说明文件重新核对了「README 写明用了 REA？」一栏，没有变化。我们的环境无法打开 X 帖子，所以对于 X 上的案例，我们依据的是表格里注明的第三方案例记录。
 
-**汇总（共 50 行，2026-12-23）：**
+**汇总（共 51 行，2026-12-28）：**
 
 - **34 个确认：** README、Agent 说明文件（AGENTS.md、CLAUDE.md）或官方案例写明用了 REA。
-- **3 个部分使用：** 只有一部分工作用了 REA。
+- **4 个部分使用：** 只有一部分工作用了 REA。
 - **6 个未核实：** 4 个只有作者本人的说法（帖子或仓库简介），2 个找不到说明用了什么工具的来源。
 - **7 个不是 REA：** 用的是其他 AI 工具（多数是 Claude Code 或 Codex 配 Ghidra、IDA）、手工逆向，或只是名字相近的无关项目。
 
@@ -67,5 +67,6 @@ REA 到底有没有帮助是另一个问题。本列表收录的两组对照实�
 | [rea_calculator](https://github.com/aitorcastel/ai_experiment_reversing_calculator)        | 是                                  | `REPORT.md` 写明 REA 7.0.0             | **已确认。** 分析对象本身是开源软件。                                                          |
 | [vostro-1550-touchpad-driver](https://github.com/palaashatri/vostro-1550-touchpad-driver)  | 是                                  | `docs/REA-ANALYSIS.md`、Evidence JSON | **已确认。** v0.1 只观察不改输入。                                                         |
 | [WorldsAdrift.NET](https://github.com/TheDutchDev/WorldsAdrift.NET)                        | 否                                  | 仓库简介写了 Claude + REA                  | **作者说用了，但 README 没写。**                                                         |
+| [ferrum-browser](https://github.com/niko4244/ferrum-browser)                               | 是                                  | `docs/research` 里有 REA 证据            | **部分。** REA 只用来检查 Chrome 安装包作参考，引擎是从零写的。                                       |
 
 如果你发现这里有错误的案例，请使用案例表单提交 Issue。

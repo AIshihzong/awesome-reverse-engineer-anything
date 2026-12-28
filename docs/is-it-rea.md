@@ -6,10 +6,10 @@
 
 Many cases are described as "built with REA". This page checks each one against the project's own README, the author's post, or the official showcase, and records what we found. First checked on 2026-10-14; the "README says REA?" column was re-checked against every linked repository's current README and agent files on 2026-11-10, with no changes. X posts could not be opened from our environment, so for them we rely on the third-party case records named in the table.
 
-**Summary (50 rows, 2026-12-23):**
+**Summary (51 rows, 2026-12-28):**
 
 - **34 confirmed:** the README, the agent instructions (AGENTS.md, CLAUDE.md) or the official showcase says REA was used.
-- **3 partial:** REA was used for part of the work only.
+- **4 partial:** REA was used for part of the work only.
 - **6 not verified:** 4 claimed only by the author (a post or the repo description), 2 with no source naming the tool.
 - **7 not REA:** other AI tools (mostly Claude Code or Codex with Ghidra or IDA), manual reverse engineering, or an unrelated project with a similar name.
 
@@ -67,5 +67,6 @@ Whether REA helps is a separate question. The two controlled comparisons in this
 | [rea_calculator](https://github.com/aitorcastel/ai_experiment_reversing_calculator)        | Yes                                  | `REPORT.md` names REA 7.0.0               | **Confirmed.** The target is open source.                                                                                               |
 | [vostro-1550-touchpad-driver](https://github.com/palaashatri/vostro-1550-touchpad-driver)  | Yes                                  | `docs/REA-ANALYSIS.md`, Evidence JSON     | **Confirmed.** v0.1 is observe-only.                                                                                                    |
 | [WorldsAdrift.NET](https://github.com/TheDutchDev/WorldsAdrift.NET)                        | No                                   | Repo description says Claude + REA        | **Claimed by the author, not in the README.**                                                                                           |
+| [ferrum-browser](https://github.com/niko4244/ferrum-browser)                               | Yes                                  | REA evidence in `docs/research`           | **Partial.** REA only inspected the Chrome package for context; the engine is written from scratch.                                     |
 
 If you find a case that is wrong here, open an issue using the case form.
