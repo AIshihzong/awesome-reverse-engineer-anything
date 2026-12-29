@@ -11,6 +11,7 @@ using System.Windows.Controls;
 using System.Windows.Media;
 using CutterPlugin.Core;
 using Microsoft.Win32;
+using PlotterLink;
 
 namespace CutterPlugin
 {
@@ -59,7 +60,7 @@ namespace CutterPlugin
         List<CutPath> design = new List<CutPath>();
         readonly Preview preview = new Preview();
         readonly StackPanel empty = new StackPanel { VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center };
-        readonly TextBlock size = Ui.Text("", "Text", 20, true), detail = Ui.Text("", "Dim"), status = Ui.Text("", "Dim");
+        readonly TextBlock advice = Ui.Text("", "Dim"), trouble = Ui.Text("", "CutLine"), size = Ui.Text("", "Text", 20, true), detail = Ui.Text("", "Dim"), status = Ui.Text("", "Dim");
         readonly ComboBox port = new ComboBox(), baud = Combo("2400", "4800", "9600", "19200", "38400", "57600", "115200"), flow = Combo("Hardware (RTS/CTS)", "Software (XON/XOFF)", "None"), rotate = Combo("0", "90", "180", "270");
         readonly CheckBox mirror = Check("Mirror (for heat transfer)"), inner = Check("Cut inside shapes first"), useOffset = Check("Blade offset, mm"), useOver = Check("Overcut, mm"), useSpeed = Check("Speed, cm/s"), useForce = Check("Force, g");
         readonly NumBox copies = new NumBox(1, 500, 1, 1, 0), offset = new NumBox(0.05, 2, 0.38, 0.01, 2), over = new NumBox(0.1, 10, 0.85, 0.05, 2), speed = new NumBox(1, 100, 20, 1, 0), force = new NumBox(1, 500, 80, 5, 0);
@@ -68,6 +69,7 @@ namespace CutterPlugin
         readonly StackPanel serialBox = new StackPanel();
         CancellationTokenSource running;
         bool loading = true, dark = true;
+        string lastUsed; // remembered only once something was sent to it
         static readonly string SettingsFile = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "CutterPlugin", "settings.txt");
 
         static ComboBox Combo(params string[] items) { var c = new ComboBox(); foreach (var i in items) c.Items.Add(i); c.SelectedIndex = 0; return c; }
@@ -94,6 +96,7 @@ namespace CutterPlugin
             var side = new StackPanel();
             var plotter = new StackPanel();
             plotter.Children.Add(Head(Ui.Plotter, "Plotter", refresh)); plotter.Children.Add(port);
+            foreach (var n in new[] { advice, trouble }) { n.Margin = new Thickness(0, 6, 0, 4); n.FontSize = 11; plotter.Children.Add(n); }
             serialBox.Children.Add(Row(Ui.Text("Baud rate"), baud, 150)); serialBox.Children.Add(Row(Ui.Text("Flow control"), flow, 150)); plotter.Children.Add(serialBox);
             side.Children.Add(Box(plotter, "Panel", 12));
             var cuts = new StackPanel();
@@ -157,7 +160,7 @@ namespace CutterPlugin
             try
             {
                 design = HpglReader.Parse(File.ReadAllText(file, Encoding.ASCII), HpglWriter.UnitsPerMm);
-                Say(design.Count == 0 ? "That file has no cut lines in it." : "Check the size and preview, then press Cut now.");
+                Say(design.Count == 0 ? "That file has no cut lines in it." : "Check the size, preview and plotter, then press Cut now.");
             }
             catch (Exception e) { design = new List<CutPath>(); Say("Could not read the design. " + e.Message); }
             Changed();
@@ -186,21 +189,52 @@ namespace CutterPlugin
             size.Text = any ? string.Format(CultureInfo.CurrentCulture, "{0:0.0} \u00d7 {1:0.0} mm", w, h) : "No design";
             detail.Text = any ? preview.Paths.Count + (preview.Paths.Count == 1 ? " cut line" : " cut lines") + ", width \u00d7 height as it will be cut" : "";
             empty.Visibility = any ? Visibility.Collapsed : Visibility.Visible;
-            cut.IsEnabled = running != null || any;
+            bool canSend = p != null && p != NotChosen;
+            string a;
+            advice.Text = p == null ? "" : p == NotChosen ? "Switch the plotter on, plug it in and press Refresh. The new entry in this list is your plotter." : about.TryGetValue(p.Key, out a) ? a : "";
+            advice.Visibility = advice.Text == "" ? Visibility.Collapsed : Visibility.Visible;
+            cut.IsEnabled = running != null || (any && canSend); test.IsEnabled = running == null && canSend;
             preview.InvalidateVisual();
         }
 
         string SelectedKey() { var p = port.SelectedItem as PortInfo; return p == null ? null : p.Key; }
 
+        static readonly PortInfo NotChosen = new PortInfo { Kind = PortKind.File, Address = "none", Label = "Choose your plotter" };
+        readonly Dictionary<string, string> about = new Dictionary<string, string>(); // advice for each entry in the list
+
         void FindPorts(string preferred)
         {
-            var found = Ports.Find();
+            var errors = new List<string>();
+            var devices = Devices.Find(errors);
+            var findings = Diagnosis.Explain(devices);
+            var list = new List<PortInfo> { NotChosen };
+            var likely = new List<PortInfo>();
+            about.Clear();
+            foreach (var f in findings.Where(f => f.Port != null))
+            {
+                list.Add(f.Port); about[f.Port.Key] = f.Advice;
+                // A paper printer normally has a Windows printer installed; a built-in COM port is rarely the plotter.
+                if (f.Port.Kind == PortKind.UsbPrinter ? f.Alternative == null : Diagnosis.Chip(Diagnosis.Id(devices.First(d => d.ComPort == f.Port.Address))) != null) likely.Add(f.Port);
+            }
+            try
+            {
+                foreach (string q in System.Drawing.Printing.PrinterSettings.InstalledPrinters)
+                {
+                    var w = new PortInfo { Kind = PortKind.WindowsPrinter, Address = q, Label = "Windows printer: " + q };
+                    list.Add(w); about[w.Key] = "Use this only if this printer was set up for your plotter. An ordinary printer would print pages of text.";
+                }
+            }
+            catch (Exception e) { errors.Add("Windows printers: " + e.Message); }
+            list.Add(new PortInfo { Kind = PortKind.File, Address = "", Label = "Save to a file" });
+
+            var problems = findings.Where(f => f.Level == Level.Problem).Select(f => f.Title + ". " + f.Advice).ToList();
+            problems.AddRange(errors.Select(e => "Could not check " + e));
+            trouble.Text = string.Join("\n\n", problems);
+            trouble.Visibility = problems.Count == 0 ? Visibility.Collapsed : Visibility.Visible;
+
             port.Items.Clear();
-            foreach (var p in found) port.Items.Add(p);
-            int i = found.FindIndex(p => p.Key == preferred);
-            // Never fall back to an ordinary paper printer by itself.
-            if (i < 0) i = found.FindIndex(p => p.Kind == PortKind.UsbPrinter || p.Kind == PortKind.Serial);
-            port.SelectedIndex = i < 0 ? found.Count - 1 : i;
+            foreach (var p in list) port.Items.Add(p);
+            port.SelectedItem = list.FirstOrDefault(p => p.Key == preferred) ?? (likely.Count == 1 ? likely[0] : NotChosen);
         }
 
         void Start(List<CutPath> paths, CutOptions options)
@@ -215,7 +249,8 @@ namespace CutterPlugin
                 where = d.FileName;
             }
             byte[] data = Encoding.ASCII.GetBytes(CutJob.ToHpgl(paths, options));
-            var serial = new SerialSettings { Baud = int.Parse((string)baud.SelectedItem), Flow = new[] { Handshake.RequestToSend, Handshake.XOnXOff, Handshake.None }[flow.SelectedIndex] };
+            var serial = new SendSettings { Baud = int.Parse((string)baud.SelectedItem), Flow = new[] { Handshake.RequestToSend, Handshake.XOnXOff, Handshake.None }[flow.SelectedIndex] };
+            if (target.Kind != PortKind.File) lastUsed = target.Key;
             SaveSettings();
             running = new CancellationTokenSource();
             var stop = running.Token;
@@ -250,7 +285,8 @@ namespace CutterPlugin
             try { foreach (var l in File.ReadAllLines(SettingsFile)) { int i = l.IndexOf('='); if (i > 0) d[l.Substring(0, i)] = l.Substring(i + 1); } }
             catch (IOException) { } catch (UnauthorizedAccessException) { }
             string v; double n;
-            FindPorts(d.TryGetValue("port", out v) ? v : null);
+            d.TryGetValue("plotter", out lastUsed);
+            FindPorts(lastUsed);
             if (d.TryGetValue("dark", out v)) dark = v == "1";
             if (d.TryGetValue("baud", out v) && baud.Items.Contains(v)) baud.SelectedItem = v;
             if (d.TryGetValue("flow", out v) && flow.Items.Contains(v)) flow.SelectedItem = v;
@@ -264,7 +300,7 @@ namespace CutterPlugin
 
         void SaveSettings()
         {
-            var l = new List<string> { "port=" + SelectedKey(), "baud=" + baud.SelectedItem, "flow=" + flow.SelectedItem, "dark=" + (dark ? "1" : "0") };
+            var l = new List<string> { "plotter=" + lastUsed, "baud=" + baud.SelectedItem, "flow=" + flow.SelectedItem, "dark=" + (dark ? "1" : "0") };
             l.AddRange(Toggles().Select(c => c.Key + "=" + (On(c.Value) ? "1" : "0")));
             l.AddRange(Numbers().Select(c => c.Key + "=" + c.Value.Value.ToString(CultureInfo.InvariantCulture)));
             try { Directory.CreateDirectory(Path.GetDirectoryName(SettingsFile)); File.WriteAllLines(SettingsFile, l); }

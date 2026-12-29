@@ -4,7 +4,7 @@
   <ItemGroup>
     <Compile Include="Tests.cs" />
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
-    <Compile Include="../src/Core/*.cs" /><Compile Include="../src/Addon/CorelExport.cs" /><Compile Include="../src/Sender/Ports.cs" /><Compile Include="../src/Setup/Installer.cs" />
+    <Compile Include="../src/Core/*.cs" /><Compile Include="../src/Addon/CorelExport.cs" /><Compile Include="../../connection-checker/src/PlotterLink/*.cs" /><Compile Include="../src/Setup/Installer.cs" />
     <Reference Include="System.Drawing" />
   </ItemGroup>
 </Project>

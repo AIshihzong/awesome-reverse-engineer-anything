@@ -8,6 +8,7 @@ using System.Threading;
 using CutterPlugin;
 using CutterPlugin.Core;
 using CutterPlugin.Setup;
+using PlotterLink;
 
 // Stand-ins with the same member names as CorelDRAW's automation objects.
 public class FakeCount { public int Count { get; set; } }
@@ -44,7 +45,7 @@ static class Tests
         if (args.Length == 2 && args[0] == "serial")
         {
             var data = Encoding.ASCII.GetBytes(CutJob.ToHpgl(CutJob.TestSquare(), new CutOptions()) );
-            Ports.Send(new PortInfo { Kind = PortKind.Serial, Address = args[1] }, data, new SerialSettings { Flow = Handshake.None }, CancellationToken.None, n => { });
+            Ports.Send(new PortInfo { Kind = PortKind.Serial, Address = args[1] }, data, new SendSettings(), CancellationToken.None, n => { });
             return 0;
         }
         Reader(); Geometry(); Corel(); Setup();

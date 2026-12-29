@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><OutputType>WinExe</OutputType><ApplicationIcon>../Ui/cutter.ico</ApplicationIcon></PropertyGroup>
   <ItemGroup>
-    <Compile Include="../Core/*.cs" /><Compile Include="../Ui/*.cs" /><EmbeddedResource Include="../Ui/Theme.xaml" LogicalName="Theme.xaml" />
+    <Compile Include="../Core/*.cs" /><Compile Include="../../../connection-checker/src/PlotterLink/*.cs" /><Compile Include="../Ui/*.cs" /><EmbeddedResource Include="../Ui/Theme.xaml" LogicalName="Theme.xaml" />
     <Reference Include="PresentationCore" /><Reference Include="PresentationFramework" /><Reference Include="WindowsBase" /><Reference Include="System.Xaml" /><Reference Include="System.Drawing" />
   </ItemGroup>
 </Project>
