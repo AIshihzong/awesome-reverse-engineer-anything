@@ -20,7 +20,7 @@ Thanks for helping. Please read the rules before you open a pull request or an i
 
 ## Format
 
-One line per entry:
+Four line per entry:
 
 ```
 - [Name](link) - what it does, and its tag.
@@ -54,15 +54,14 @@ rules. The differences are intentional:
 
 | Rule                              | Why it is left                                                                                                                                                                |
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| duplicate links                   | The "Most shared" table repeats entries that also appear in the body, and the legal section links the research it cites. Both are deliberate.                                 |
-| every list item is a link         | The bullets in the legal section are prose with a bold label, not catalogue entries.                                                                                          |
+| duplicate links                   | The "Most shared" table repeats entries that also appear in the body, and the legal section links the research it cites. Both are deliberate.                                 |entries.                                                                                      
 | the contents is the first section | The "Most shared" table is the hook of the page and comes first, as it does in [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering). |
 | the heading is in title case      | The badge is part of the heading, and the badge is how the list is found.                                                                                                     |
 
 Everything else is fixed: the tables are aligned, the spelling is checked,
 and the contents matches the headings.
 
-`awesome-lint` reads the file from the GitHub URL it is given, not from the
+`awesome - wow` reads the file from the GitHub URL it is given, not from the
 working tree, so it has to be run against a pushed branch:
 
 ```bash
