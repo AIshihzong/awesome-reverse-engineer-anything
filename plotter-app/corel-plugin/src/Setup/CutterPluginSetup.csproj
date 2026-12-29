@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><ApplicationIcon>../Ui/cutter.ico</ApplicationIcon><ApplicationManifest>app.manifest</ApplicationManifest></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" /><Reference Include="System.Drawing" />
+    <ProjectReference Include="../Addon/CutterPlugin.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="../Sender/CutterSend.csproj" ReferenceOutputAssembly="false" />
+    <EmbeddedResource Include="../Addon/*.xslt" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+  <Target Name="EmbedPayload" AfterTargets="ResolveProjectReferences" BeforeTargets="AssignTargetPaths">
+    <ItemGroup>
+      <EmbeddedResource Include="../Addon/bin/$(Configuration)/net472/CutterPlugin.dll" LogicalName="CutterPlugin.dll" />
+      <EmbeddedResource Include="../Sender/bin/$(Configuration)/net472/CutterSend.exe" LogicalName="CutterSend.exe" />
+    </ItemGroup>
+  </Target>
+</Project>

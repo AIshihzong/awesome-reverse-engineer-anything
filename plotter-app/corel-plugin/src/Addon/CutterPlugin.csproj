@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="../Ui/*.cs" /><EmbeddedResource Include="../Ui/Theme.xaml" LogicalName="Theme.xaml" />
+    <Reference Include="PresentationCore" /><Reference Include="PresentationFramework" /><Reference Include="WindowsBase" /><Reference Include="System.Xaml" />
+  </ItemGroup>
+</Project>

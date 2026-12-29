@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" /><Reference Include="PresentationFramework" /><Reference Include="WindowsBase" /><Reference Include="System.Xaml" />
+    <ProjectReference Include="../../src/Addon/CutterPlugin.csproj" />
+  </ItemGroup>
+</Project>
