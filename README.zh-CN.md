@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-28。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-31。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -135,7 +135,6 @@
 - [OpenRsG/GunZRs](https://github.com/OpenRsG/GunZRs) - `REA` 用 Rust + Bevy 重写《GunZ: The Duel》，读取 Steam 安装的原版资源。原版可执行文件有加壳，REA 在移植中的作用有限。Apache-2.0。
 - [a-barzanti/ai-rebuilds](https://github.com/a-barzanti/ai-rebuilds) - `REA` 社区项目，把停止更新的游戏复原到浏览器中。贡献者用 REA 写出规格，再据此构建。规则禁止提交原版游戏文件。MIT。
 - [mesflit/scp-cb-remaster-godot-android](https://github.com/mesflit/scp-cb-remaster-godot-android) - `REA` 把免费同人游戏《SCP: Containment Breach Remaster》0.5.0 原生移植到 Android（Godot 4.6）。先用 REA 6.10.1 分析 `CB-Remaster.exe` 及其 .NET 程序集，证据 JSON 放在 `analysis/`。目前做了三个区域和四个 SCP。仓库附带压缩后的原版素材。CC BY-SA 3.0，与原作相同。
-- [TheDutchDev/WorldsAdrift.NET](https://github.com/TheDutchDev/WorldsAdrift.NET) - `REA` 为 2019 年停服的《Worlds Adrift》客户端写的 .NET 本地服务器，替代原来的登录服务和 SpatialOS 游戏服务器：角色、制作、采集、飞船、领地和 255 座岛屿的世界都能用。部分初始数值来自更早的 Worlds Adrift Reborn 项目。仓库简介说用 Claude 和 REA 逆向了服务器，README 没写用了什么工具。需要自备游戏，仓库不含游戏文件和背景文本。粉丝项目，未获 Bossa Studios 认可。MIT。
 
 ### 桌面应用与工具复刻
 
@@ -205,6 +204,7 @@
 - [ArvinYin1/grokbot-animation-anatomy](https://github.com/ArvinYin1/grokbot-animation-anatomy) - `手工逆向` Grok Bot 头像动画引擎的可交互讲解页，来自对应用 `app.asar` 的静态分析：逐行移植的引擎与原版逐帧对照，另附提取出的动画数据（53 种状态）。仅供学习，提取的数据归原作者所有。MIT。
 - [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub) - `重写` 用 SVG 复刻 x.ai bot 头像的 14 种状态，所有常数都从参考视频里逐帧量出，没有取自应用本身。MIT 只覆盖代码，不覆盖设计。
 - [aliasfoxkde/FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) - `Rebuild` FireCraft：以 Adobe Fireworks CS6 为原型、用 Rust（egui）clean-room 重写的位图与矢量编辑器，带 MCP 服务，提供 Windows、macOS、Linux 和网页版。仓库名说明是用 Craft Anything 做的，README 没有提到工具。不含 Adobe 代码。早期版本（v0.3.11）。MIT。
+- [foldablezombie/REA-math](https://github.com/foldablezombie/REA-math) - `AI 逆向` 从已完成的 Lean 4 证明倒推的 Agent Skill 和本地工作台：还原可能的证明思路，测试会失败的更简单方案，并把每一步对应到 Lean 声明。借用了 REA 的方法，但记录下来的运行用的是 Codex，不是 REA 工具本身。附带交互演示，以及对 660 个情形重放、核对有限计算的测试。MIT。由维护者本人推荐。
 
 ## 静态重编译：把游戏翻译成原生程序
 
