@@ -35,7 +35,7 @@
 
 How each tag is checked: [How this list stays accurate](#how-this-list-stays-accurate).
 
-> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-28. REA and the projects around it move weekly, so read the date next to a number before relying on it.
+> Figures and links in this list were checked on 2026-10-21, with REA's star count refreshed on 2026-11-01, and the entries added since refreshed on 2026-12-31. REA and the projects around it move weekly, so read the date next to a number before relying on it.
 
 > ⚠️ Reverse engineering is governed by local law, software licenses and terms of service. This list covers only public information, for learning, research, interoperability and preservation. Make sure you are allowed to analyse the target. See [Legal and controversy](#legal-and-controversy).
 
@@ -200,6 +200,7 @@ These projects came up alongside REA. Their READMEs do not say REA was used, so 
 - [ArvinYin1/grokbot-animation-anatomy](https://github.com/ArvinYin1/grokbot-animation-anatomy) - `Manual RE` Interactive explainer of the Grok Bot avatar engine, from static analysis of the app's `app.asar`: a line-level port checked frame by frame against the original, plus extracted animation data (53 states). Study use only; extracted data stays with its owners. MIT.
 - [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub) - `Rebuild` SVG recreation of the x.ai bot avatar's 14 states, with every constant measured off a reference video rather than taken from the app. MIT for the code, not the design.
 - [aliasfoxkde/FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) - `Rebuild` FireCraft, a clean-room Rust (egui) raster and vector editor modelled on Adobe Fireworks CS6, with an MCP server and builds for Windows, macOS, Linux and the web. The repo name says it was made with Craft Anything; the README names no tool. Contains no Adobe code. Early (v0.3.11). MIT.
+- [foldablezombie/REA-math](https://github.com/foldablezombie/REA-math) - `AI-RE` Agent skill and local studio that work backwards from a finished Lean 4 proof: they recover a likely proof strategy, test simpler alternatives that fail, and link each step to Lean declarations. It borrows REA's method, but the recorded runs use Codex, not the REA tool. Ships an interactive demo and a 660-case replay that checks the finite calculations. MIT. Suggested by its maintainer.
 
 ## Static recompilation: games rebuilt as native code
 

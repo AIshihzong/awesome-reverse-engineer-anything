@@ -35,7 +35,7 @@
 
 每个标签怎么核对，见[这份列表怎么保证准确](#这份列表怎么保证准确)。
 
-> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-28。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
+> 本列表中的数据与链接核对于 2026-10-21，REA 星数更新于 2026-11-01，此后新增的条目更新于 2026-12-31。REA 及其周边项目每周都在变化，引用某个数字前请先看它旁边的日期。
 
 ## 今天就能用
 
@@ -205,6 +205,7 @@
 - [ArvinYin1/grokbot-animation-anatomy](https://github.com/ArvinYin1/grokbot-animation-anatomy) - `手工逆向` Grok Bot 头像动画引擎的可交互讲解页，来自对应用 `app.asar` 的静态分析：逐行移植的引擎与原版逐帧对照，另附提取出的动画数据（53 种状态）。仅供学习，提取的数据归原作者所有。MIT。
 - [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub) - `重写` 用 SVG 复刻 x.ai bot 头像的 14 种状态，所有常数都从参考视频里逐帧量出，没有取自应用本身。MIT 只覆盖代码，不覆盖设计。
 - [aliasfoxkde/FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) - `Rebuild` FireCraft：以 Adobe Fireworks CS6 为原型、用 Rust（egui）clean-room 重写的位图与矢量编辑器，带 MCP 服务，提供 Windows、macOS、Linux 和网页版。仓库名说明是用 Craft Anything 做的，README 没有提到工具。不含 Adobe 代码。早期版本（v0.3.11）。MIT。
+- [foldablezombie/REA-math](https://github.com/foldablezombie/REA-math) - `AI 逆向` 从已完成的 Lean 4 证明倒推的 Agent Skill 和本地工作台：还原可能的证明思路，测试会失败的更简单方案，并把每一步对应到 Lean 声明。借用了 REA 的方法，但记录下来的运行用的是 Codex，不是 REA 工具本身。附带交互演示，以及对 660 个情形重放、核对有限计算的测试。MIT。由维护者本人推荐。
 
 ## 静态重编译：把游戏翻译成原生程序
 
