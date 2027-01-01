@@ -224,6 +224,7 @@
 每一步都和原程序录下来的行为做对照的重写，Agent 不会越改越偏。同样的思路也见于[同一波浪潮](#同一波浪潮未写明使用-rea-的-ai-逆向项目)里的 rook（以 Roblox Studio 录制结果做测试）和 zx-reaper，以及[桌面应用与工具复刻](#桌面应用与工具复刻)里给每个基于 REA 的重建都跑差分测试的 feature-heist。
 
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - `重写` 把应用一块一块地重写成 Rust：先录下原来的 Node.js、Python、C、Go、Ruby 或 Java 程序返回什么、抛出什么，由你的编程 Agent 写 Rust，每一块都要和录制结果逐一回放对照通过才继续，直到整个应用变成纯 Rust。代表案例是 Prettier 的 Rust 移植，17,224 次录制运行逐字节一致，快约 19 倍。支持 Claude Code、Codex、Cursor、Gemini CLI 和 OpenCode。重写的是你手里有源码的程序，所以不算逆向；它只能发现录制覆盖到的差异。约 4,400 Star（2026-11-19）。MIT。
+- [HediBannour/clonelab](https://github.com/HediBannour/clonelab) - `重写` 只从外部观察：拿一份网页应用的 HAR 录制，用全新的代码写出 OpenAPI 契约、带类型的客户端和模拟服务器。录到的每条路由都要再调用一遍，也要故意错误地调用一遍，状态码、类型和字段都和录制一致才能得分。界面、Agent 对话、平台跳跃游戏和界面音效也用同样的方法研究，各有自己的检查。它不读取源码，也不读取二进制文件，所以不算对程序的逆向；它只知道录制里出现过的行为。本地 MCP 服务器，支持 Claude Code、Codex、Cursor 和 Claude Desktop。MIT。
 
 ## 插件与集成
 
